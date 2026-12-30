@@ -53,7 +53,7 @@ vBook là ứng dụng hỗ trợ quản lý, theo dõi và cập nhật truyệ
 ## 🔗 Link nguồn
 
 ```
-https://raw.githubusercontent.com/WillSun28/vbook-extensions/refs/heads/main/plugin.json
+https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/refs/heads/main/plugin.json
 ```
 
 ## 🔧 Cách thêm nguồn truyện
@@ -70,6 +70,6 @@ https://raw.githubusercontent.com/WillSun28/vbook-extensions/refs/heads/main/plu
 
 Bấm vào link bên dưới để mở VBook và cài nguồn tự động:
 
-👉 [Thêm nguồn VBook Extensions (Will Sun)](https://willsun28.github.io/vbook-extensions/assets/install.html)
+👉 [Thêm nguồn VBook Extensions (Will Sun)](https://duongkhang2810.github.io/vbook-extensions/assets/install.html)
 
 Nếu link không mở được app, hãy dùng **Cách 1** và dán link nguồn thủ công
