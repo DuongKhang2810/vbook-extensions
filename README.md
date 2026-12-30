@@ -18,12 +18,12 @@ vBook là ứng dụng hỗ trợ quản lý, theo dõi và cập nhật truyệ
 | TruyenQQ | <img src="icon/truyenqq.com.vn.png" width="30"> | Comic | Tiếng Việt | https://truyenqq.com.vn | v2 |
 | NetTruyenViet | <img src="icon/nettruyenviet10.com.png" width="30"> | Comic | Tiếng Việt | https://nettruyenviet10.com | v2 |
 | Góc Truyện Tranh | <img src="icon/goctruyentranhvui41.com.png" width="30"> | Comic | Tiếng Việt | https://goctruyentranhvui41.com | v2 |
-| HentaiVN 🔞 | <img src="icon/hentaivnreal.com.png" width="30"> | Comic | Tiếng Việt | https://www.hentaivnreal.com | v3 |
-| VinaHentai 🔞 | <img src="icon/vinahentai.bond.png" width="30"> | Comic | Tiếng Việt | https://vinahentai.bond | v7 |
-| WebtoonScan 🔞 | <img src="icon/webtoonscan.com.png" width="30"> | Comic | Tiếng Anh | https://webtoonscan.com | v4 |
+| HentaiVN 🔞 | <img src="icon/hentaivnreal.com.png" width="30"> | Comic | Tiếng Việt | https://www.hentaivnreal.com | v4 |
+| VinaHentai 🔞 | <img src="icon/vinahentai.love.png" width="30"> | Comic | Tiếng Việt | https://vinahentai.love | v8 |
+| WebtoonScan 🔞 | <img src="icon/webtoonscan.net.png" width="30"> | Comic | Tiếng Anh | https://webtoonscan.net | v5 |
 | ManhwaBuddy 🔞 | <img src="icon/manhwabuddy.com.png" width="30"> | Comic | Tiếng Anh | https://manhwabuddy.com | v3 |
 | HentaiVietsub.com 🔞 | <img src="icon/hentaivietsub.com.png" width="30"> | Video | Tiếng Việt | https://hentaivietsub.com | v2 |
-| WatchHentai.net 🔞 | <img src="icon/watchhentai.net.png" width="30"> | Video | Tiếng Anh | https://watchhentai.net | v4 |
+| WatchHentai.net 🔞 | <img src="icon/watchhentai.net.png" width="30"> | Video | Tiếng Anh | https://watchhentai.net | v5 |
 | HHTQHAY.VIP | <img src="icon/hhtqhay.vip.png" width="30"> | Video | Tiếng Việt | https://hhtqhay.vip | v2 |
 
 ## ⬇️ Download

@@ -139,7 +139,7 @@
     {
       "name": "HentaiVN",
       "author": "Will Sun",
-      "version": 3,
+      "version": 4,
       "source": "https://hentaivnreal.com",
       "path": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/zip/hentaivnreal.com.zip",
       "icon": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/icon/hentaivnreal.com.png",
@@ -151,11 +151,11 @@
     {
       "name": "VinaHentai",
       "author": "Will Sun",
-      "version": 7,
-      "source": "https://vinahentai.bond",
-      "path": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/zip/vinahentai.bond.zip",
-      "icon": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/icon/vinahentai.bond.png",
-      "description": "Đọc truyện trên trang vinahentai.bond",
+      "version": 8,
+      "source": "https://vinahentai.love",
+      "path": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/zip/vinahentai.love.zip",
+      "icon": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/icon/vinahentai.love.png",
+      "description": "Đọc truyện trên trang vinahentai.love",
       "type": "comic",
       "locale": "vi_VN",
       "tag": "nsfw"
@@ -163,11 +163,11 @@
     {
       "name": "WebtoonScan",
       "author": "Will Sun",
-      "version": 4,
-      "source": "https://webtoonscan.com",
-      "path": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/zip/webtoonscan.com.zip",
-      "icon": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/icon/webtoonscan.com.png",
-      "description": "Read comics on webtoonscan.com",
+      "version": 5,
+      "source": "https://webtoonscan.net",
+      "path": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/zip/webtoonscan.net.zip",
+      "icon": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/icon/webtoonscan.net.png",
+      "description": "Read comics on webtoonscan.net",
       "type": "comic",
       "locale": "en_US",
       "tag": "nsfw"
@@ -199,7 +199,7 @@
     {
       "name": "WatchHentai.net",
       "author": "Will Sun",
-      "version": 4,
+      "version": 5,
       "source": "https://watchhentai.net",
       "path": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/zip/watchhentai.net.zip",
       "icon": "https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/main/icon/watchhentai.net.png",
