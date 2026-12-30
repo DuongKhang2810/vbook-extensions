@@ -29,7 +29,7 @@
     {
       "name": "Truyện Net",
       "author": "Will Sun",
-      "version": 3,
+      "version": 4,
       "source": "https://truyennet.vn",
       "path": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/zip/truyennet.vn.zip",
       "icon": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/icon/truyennet.vn.png",
@@ -62,7 +62,7 @@
     {
       "name": "Valvrareteam",
       "author": "Will Sun",
-      "version": 5,
+      "version": 6,
       "source": "https://valvrareteam.net",
       "path": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/zip/valvrareteam.net.zip",
       "icon": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/icon/valvrareteam.net.png",
@@ -73,8 +73,8 @@
     {
       "name": "Sói Xám (Fanqie)",
       "author": "Will Sun",
-      "version": 24,
-      "source": "https://api.langge.cf",
+      "version": 25,
+      "source": "http://219.154.201.122:5006",
       "path": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/zip/api.langge.cf.zip",
       "icon": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/icon/api.langge.cf.png",
       "description": "Đọc truyện Fanqie trên Sói Xám",
@@ -128,7 +128,7 @@
     {
       "name": "Góc Truyện Tranh",
       "author": "Will Sun",
-      "version": 1,
+      "version": 2,
       "source": "https://goctruyentranhvui41.com",
       "path": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/zip/goctruyentranhvui41.com.zip",
       "icon": "https://raw.githubusercontent.com/WillSun28/vbook-extensions/main/icon/goctruyentranhvui41.com.png",

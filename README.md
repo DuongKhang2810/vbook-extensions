@@ -8,16 +8,16 @@ vBook là ứng dụng hỗ trợ quản lý, theo dõi và cập nhật truyệ
 |:-------------:|:----:|:----:|:--------:|:-------:|:-------:|
 | Tiệm Truyện Chữ | <img src="icon/tiemtruyenchu.com.png" width="30"> | Novel | Tiếng Việt | https://tiemtruyenchu.com | v12 |
 | NetTruyen | <img src="icon/nettruyen.com.vn.png" width="30"> | Novel | Tiếng Việt | https://nettruyen.com.vn | v2 |
-| Truyện Net | <img src="icon/truyennet.vn.png" width="30"> | Novel | Tiếng Việt | https://truyennet.vn | v3 |
+| Truyện Net | <img src="icon/truyennet.vn.png" width="30"> | Novel | Tiếng Việt | https://truyennet.vn | v4 |
 | Truyện Dịch AI | <img src="icon/truyendichai.com.png" width="30"> | Novel | Tiếng Việt | https://truyendichai.com | v3 |
 | TruyenCV.io | <img src="icon/truyencv.io.png" width="30"> | Novel | Tiếng Việt | https://truyencv.io | v2 |
-| Valvrareteam | <img src="icon/valvrareteam.net.png" width="30"> | Novel | Tiếng Việt | https://valvrareteam.net | v5 |
-| Sói Xám (Fanqie) | <img src="icon/api.langge.cf.png" width="30"> | Novel | Tiếng Trung | https://api.langge.cf | v24 |
+| Valvrareteam | <img src="icon/valvrareteam.net.png" width="30"> | Novel | Tiếng Việt | https://valvrareteam.net | v6 |
+| Sói Xám (Fanqie) | <img src="icon/api.langge.cf.png" width="30"> | Novel | Tiếng Trung | http://219.154.201.122:5006 | v25 |
 | po18sm | <img src="icon/po18sm.com.png" width="30"> | Novel | Tiếng Trung | https://www.po18sm.com | v4 |
 | xsw | <img src="icon/m.xsw.tw.png" width="30"> | Novel | Tiếng Trung | https://m.xsw.tw | v3 |
 | TruyenQQ | <img src="icon/truyenqq.com.vn.png" width="30"> | Comic | Tiếng Việt | https://truyenqq.com.vn | v2 |
 | NetTruyenViet | <img src="icon/nettruyenviet10.com.png" width="30"> | Comic | Tiếng Việt | https://nettruyenviet10.com | v2 |
-| Góc Truyện Tranh | <img src="icon/goctruyentranhvui41.com.png" width="30"> | Comic | Tiếng Việt | https://goctruyentranhvui41.com | v1 |
+| Góc Truyện Tranh | <img src="icon/goctruyentranhvui41.com.png" width="30"> | Comic | Tiếng Việt | https://goctruyentranhvui41.com | v2 |
 | HentaiVN 🔞 | <img src="icon/hentaivnreal.com.png" width="30"> | Comic | Tiếng Việt | https://www.hentaivnreal.com | v3 |
 | VinaHentai 🔞 | <img src="icon/vinahentai.bond.png" width="30"> | Comic | Tiếng Việt | https://vinahentai.bond | v7 |
 | WebtoonScan 🔞 | <img src="icon/webtoonscan.com.png" width="30"> | Comic | Tiếng Anh | https://webtoonscan.com | v4 |
@@ -53,7 +53,7 @@ vBook là ứng dụng hỗ trợ quản lý, theo dõi và cập nhật truyệ
 ## 🔗 Link nguồn
 
 ```
-https://raw.githubusercontent.com/DuongKhang2810/vbook-extensions/refs/heads/main/plugin.json
+https://raw.githubusercontent.com/WillSun28/vbook-extensions/refs/heads/main/plugin.json
 ```
 
 ## 🔧 Cách thêm nguồn truyện
